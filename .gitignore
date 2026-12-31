@@ -1,0 +1,76 @@
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==================== Virtual environments ====================
+/your_path/
+.venv/
+venv/
+env/
+conda-env/
+minimind-env/
+
+# ==================== Model weights ====================
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+/minimind-3/
+/minimind-3-moe/
+
+# ==================== Training datasets ====================
+/dataset/**/*.jsonl
+/dataset/**/*.parquet
+/dataset/**/*.arrow
+
+# ==================== Training outputs ====================
+out/
+output/
+outputs/
+checkpoint/
+checkpoints/
+logs/
+runs/
+wandb/
+swanlog/
+lightning_logs/
+*.log
+
+# ==================== Cache ====================
+.cache/
+.huggingface/
+modelscope_cache/
+
+# ==================== Environment and secrets ====================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==================== IDE ====================
+.idea/
+.vscode/
+*.iml
+
+# ==================== Operating system ====================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==================== Original project ====================
+website/
+docs-minimind/
+
+# ==================== Temporary files ====================
+*.tmp
+*.bak
+*.swp
